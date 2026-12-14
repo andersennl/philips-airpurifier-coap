@@ -38,7 +38,7 @@
   "issue_tracker": "https://github.com/kongo09/philips-airpurifier-coap/issues",
   "requirements": [
     "aioairctrl==0.3.1",
-    "getmac>=0.9.4"
+    "getmac==0.9.6"
   ],
   "version": "v0.37"
 }
